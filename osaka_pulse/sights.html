@@ -4,10 +4,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet"/>
+<meta name="description" content="大阪城、通天閣、海遊館、四天王寺、文楽、でんでんタウンなど大阪の主要観光スポットとエリアガイド。"/>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"/>
 <title>Sights - OSAKA DISCOVER</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Noto+Serif:wght@600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="css/style.css" rel="stylesheet"/>
 <style>
         .glass-card {
@@ -38,12 +39,11 @@
 </div>
 </div>
 <div class="flex items-center gap-6">
-<span class="text-sm font-bold text-slate-700 cursor-pointer hover:text-red-600 transition-colors">JP/EN</span>
-<button class="active:scale-95 transition-transform duration-150 p-2 rounded-full hover:bg-surface-container">
-<span class="material-symbols-outlined text-slate-700" data-icon="search">search</span>
-</button>
 </div>
 </div>
+</nav>
+<nav class="md:hidden fixed top-20 inset-x-0 z-40 bg-white/90 backdrop-blur-md border-b border-gray-200/80 flex gap-5 px-4 py-2 overflow-x-auto text-sm font-bold text-slate-700">
+<a href="sights.html">Sights</a><a href="food.html">Food</a><a href="food.html">Shopping</a><a href="planning.html">Planning</a><a href="news.html">News</a>
 </nav>
 <!-- Hero Section -->
 <section class="relative h-[921px] w-full overflow-hidden">
@@ -114,9 +114,9 @@
 <div class="relative z-10">
 <h3 class="font-headline-md text-headline-md text-on-surface mb-4">あなたにぴったりの<br/>観光ルートを見つけましょう</h3>
 <p class="text-on-surface-variant mb-8 max-w-lg">大阪のエキスパートが厳選した、モデルコースを多数掲載。効率よく街を巡るお手伝いをします。</p>
-<button class="bg-primary text-white px-8 py-4 rounded-full font-bold hover:shadow-lg transition-all flex items-center gap-2">
-                            コースを見る <span class="material-symbols-outlined">explore</span>
-</button>
+<a class="inline-flex bg-primary text-white px-8 py-4 rounded-full font-bold hover:shadow-lg transition-all items-center gap-2" href="planning.html">
+                            旅の計画を見る <span class="material-symbols-outlined">explore</span>
+</a>
 </div>
 <span class="material-symbols-outlined absolute -right-8 -bottom-8 text-[200px] text-surface-container-highest opacity-50 select-none">map</span>
 </div>
@@ -176,9 +176,9 @@
 <div class="w-full md:w-1/2 h-[500px] bg-slate-100 rounded-2xl overflow-hidden shadow-inner relative">
 <img class="w-full h-full object-cover grayscale opacity-50" data-alt="Stylized map of Osaka city highlights showing major transportation lines and landmark icons in a modern illustrative style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoJjjC_up6zuFPbzDmfEr_yc6sjUBAeAjZnzXCmSrR0iPLlETWswS_z4vaByt-TwcrYXOPF3sU4fyMU5b0LkPiLn5LHCCOh2UKNCYM6VmIRfVp8rCbu4CeiormX5sB5eqBHIsbcn5aQxJTmzIJpBLgMMvyaMdgKFyXfA7SyqwAxPI-ogAsDqdtjmJGxWw8PQ8DWc_XGWZQzYqnTO68koh7PHTFhk3cIoenbPqfmX6UjfOLWRcOdHngQSKpIJkbc9ftN9dbQNrVMMY"/>
 <div class="absolute inset-0 flex items-center justify-center">
-<button class="bg-white text-on-surface px-6 py-3 rounded-full shadow-lg font-bold flex items-center gap-2 hover:bg-primary hover:text-white transition-all">
-<span class="material-symbols-outlined">map</span> 地図で周辺を探す
-                        </button>
+<a class="bg-white text-on-surface px-6 py-3 rounded-full shadow-lg font-bold flex items-center gap-2 hover:bg-primary hover:text-white transition-all" href="planning.html">
+<span class="material-symbols-outlined">map</span> 交通・アクセスを見る
+                        </a>
 </div>
 </div>
 <div class="w-full md:w-1/2">
@@ -238,18 +238,15 @@
 </ul>
 </div>
 <div>
-<h4 class="font-bold text-blue-900 mb-6">Stay Connected</h4>
-<p class="text-slate-500 mb-4">メールマガジンを購読して最新情報を受け取る</p>
-<div class="flex gap-2">
-<input class="bg-white border border-gray-200 rounded-lg px-4 py-2 w-full focus:ring-2 focus:ring-red-600 focus:border-transparent" placeholder="Email address" type="email"/>
-<button class="bg-red-600 text-white p-2 rounded-lg hover:bg-red-700 transition-colors">
-<span class="material-symbols-outlined">send</span>
-</button>
-</div>
+<h4 class="font-bold text-blue-900 mb-6">旅の情報</h4>
+<ul class="space-y-3">
+<li><a class="text-slate-500 hover:text-red-600 hover:underline transition-colors" href="news.html">季節のイベント</a></li>
+<li><a class="text-slate-500 hover:text-red-600 hover:underline transition-colors" href="planning.html">交通・空港アクセス</a></li>
+</ul>
 </div>
 </div>
 <div class="max-w-7xl mx-auto px-8 mt-12 pt-8 border-t border-gray-200">
-<p class="text-slate-500 text-center">© 大阪観光局 2024. 無断複写・転載を禁じます。</p>
+<p class="text-slate-500 text-center">© 大阪観光局 2026. 無断複写・転載を禁じます。</p>
 </div>
 </footer>
 </body></html>

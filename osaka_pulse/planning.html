@@ -4,6 +4,8 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet"/>
+<meta name="description" content="大阪旅行の計画に役立つ交通、空港アクセス、季節の服装、両替と支払いの基本情報。"/>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"/>
 <title>Planning - OSAKA DISCOVER</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Noto+Serif:ital,wght@0,600;1,600&amp;display=swap" rel="stylesheet"/>
@@ -36,14 +38,13 @@
 </nav>
 </div>
 <div class="flex items-center gap-6">
-<button class="text-slate-700 font-bold text-sm">JP/EN</button>
-<div class="flex items-center gap-2 text-slate-700 active:scale-95 transition-transform duration-150 cursor-pointer">
-<span class="material-symbols-outlined" data-icon="search">search</span>
-</div>
 </div>
 </div>
 </header>
-<main class="pt-20">
+<nav class="md:hidden fixed top-20 inset-x-0 z-40 bg-white/90 backdrop-blur-md border-b border-gray-200/80 flex gap-5 px-4 py-2 overflow-x-auto text-sm font-bold text-slate-700">
+<a href="sights.html">Sights</a><a href="food.html">Food</a><a href="food.html">Shopping</a><a href="planning.html">Planning</a><a href="news.html">News</a>
+</nav>
+<main class="pt-32 md:pt-20">
 <!-- Hero Section & Hotel Search -->
 <section class="relative h-[450px] flex items-center justify-center overflow-hidden">
 <img alt="Osaka city skyline at dusk with neon lights and modern architecture" class="absolute inset-0 w-full h-full object-cover" data-alt="Stunning sunset view of Osaka city skyline with the Tsutenkaku Tower glowing in warm golden light and neon urban details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-M0Xxh1e4DNcAmz-XcymYxafUeuOW80xQGdeQlBb0uVyPVno8KbF9PlRhdDAjxFwxkfM7p5KmN7yKEYHfauOUm4I0IeDCY6MjuGLMAgphfWD5_2GBah9cmx28GYVFrs9-C_tddqopjyyXF_Y-E6oJK0rexM5WJCf4a1D3Qg0qWiNQ7UGNA_G36KeDCDCjVnjazB-FkOFF3iUeHQz0VF7dmPradKL5ok3QVzPlW02-IlwdrDyyfiwq4NyBQAwXOI-vaCb3CjmxVko"/>
@@ -53,33 +54,11 @@
 <span class="font-label-caps text-label-caps text-white mb-4 block">TRAVEL PLANNING</span>
 <h1 class="font-display-lg text-display-lg text-white mb-8">旅の計画と基本情報</h1>
 </div>
-<!-- Hotel Booking Widget -->
-<div class="bg-white rounded-xl shadow-2xl p-6 grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
-<div class="space-y-2">
-<label class="text-xs font-bold text-slate-500 uppercase tracking-wider">目的地</label>
-<div class="relative">
-<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary" data-icon="location_on">location_on</span>
-<input class="w-full pl-10 pr-4 py-3 bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary text-body-md" placeholder="エリアを選択" type="text" value="大阪市内"/>
-</div>
-</div>
-<div class="space-y-2">
-<label class="text-xs font-bold text-slate-500 uppercase tracking-wider">宿泊日</label>
-<div class="relative">
-<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary" data-icon="calendar_today">calendar_today</span>
-<input class="w-full pl-10 pr-4 py-3 bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary text-body-md" type="text" value="2024.11.20 - 11.25"/>
-</div>
-</div>
-<div class="space-y-2">
-<label class="text-xs font-bold text-slate-500 uppercase tracking-wider">人数</label>
-<div class="relative">
-<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary" data-icon="person">person</span>
-<input class="w-full pl-10 pr-4 py-3 bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary text-body-md" type="text" value="2名 1部屋"/>
-</div>
-</div>
-<button class="bg-primary hover:bg-primary-container text-white py-3.5 px-6 rounded-lg font-bold flex items-center justify-center gap-2 transition-all active:scale-95">
-<span class="material-symbols-outlined" data-icon="search">search</span>
-                        ホテルを検索
-                    </button>
+<!-- Area Quick Links -->
+<div class="bg-white rounded-xl shadow-2xl p-6 grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+<a class="py-4 px-6 bg-surface-container-low rounded-lg font-bold text-on-surface hover:bg-surface-container transition-colors" href="sights.html">梅田・大阪城エリア</a>
+<a class="py-4 px-6 bg-surface-container-low rounded-lg font-bold text-on-surface hover:bg-surface-container transition-colors" href="food.html">難波・道頓堀エリア</a>
+<a class="py-4 px-6 bg-surface-container-low rounded-lg font-bold text-on-surface hover:bg-surface-container transition-colors" href="news.html">季節のイベント</a>
 </div>
 </div>
 </section>
@@ -94,72 +73,53 @@
 <div class="flex items-center justify-between mb-8">
 <h2 class="font-headline-md text-headline-md flex items-center gap-3 text-secondary">
 <span class="material-symbols-outlined text-4xl" data-icon="cloud_queue">cloud_queue</span>
-                            大阪の天気予報
+                            大阪の季節と服装
                         </h2>
-<span class="text-slate-500 font-medium">Osaka, JP</span>
+<span class="text-slate-500 font-medium">Season Guide</span>
 </div>
-<div class="grid grid-cols-2 sm:grid-cols-5 gap-4">
-<!-- Today -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
 <div class="bg-primary-container/10 rounded-xl p-4 text-center border border-primary/10">
-<p class="font-bold text-primary mb-2">今日</p>
+<p class="font-bold text-primary mb-2">春（3〜5月）</p>
 <span class="material-symbols-outlined text-4xl text-primary mb-2" data-icon="wb_sunny">wb_sunny</span>
-<p class="text-2xl font-black text-on-surface">22°</p>
-<p class="text-xs text-slate-500">14°</p>
-</div>
-<!-- Next Days -->
-<div class="p-4 text-center">
-<p class="font-medium text-slate-600 mb-2">11/21</p>
-<span class="material-symbols-outlined text-3xl text-secondary mb-2" data-icon="partly_sunny">partly_cloudy_day</span>
-<p class="text-xl font-bold text-on-surface">20°</p>
-<p class="text-xs text-slate-500">12°</p>
+<p class="text-sm text-on-surface-variant">桜の季節。薄手の上着があると安心です。</p>
 </div>
 <div class="p-4 text-center">
-<p class="font-medium text-slate-600 mb-2">11/22</p>
-<span class="material-symbols-outlined text-3xl text-slate-400 mb-2" data-icon="cloud">cloud</span>
-<p class="text-xl font-bold text-on-surface">18°</p>
-<p class="text-xs text-slate-500">11°</p>
+<p class="font-medium text-slate-600 mb-2">夏（6〜8月）</p>
+<span class="material-symbols-outlined text-3xl text-secondary mb-2" data-icon="sunny">sunny</span>
+<p class="text-sm text-on-surface-variant">蒸し暑い日が多く、涼しい服装と水分補給を。</p>
 </div>
 <div class="p-4 text-center">
-<p class="font-medium text-slate-600 mb-2">11/23</p>
-<span class="material-symbols-outlined text-3xl text-on-secondary-container mb-2" data-icon="rainy">rainy</span>
-<p class="text-xl font-bold text-on-surface">16°</p>
-<p class="text-xs text-slate-500">10°</p>
+<p class="font-medium text-slate-600 mb-2">秋（9〜11月）</p>
+<span class="material-symbols-outlined text-3xl text-slate-400 mb-2" data-icon="wb_cloudy">wb_cloudy</span>
+<p class="text-sm text-on-surface-variant">紅葉の季節。朝晩は羽織ものが便利です。</p>
 </div>
 <div class="p-4 text-center">
-<p class="font-medium text-slate-600 mb-2">11/24</p>
-<span class="material-symbols-outlined text-3xl text-secondary mb-2" data-icon="wb_cloudy">wb_cloudy</span>
-<p class="text-xl font-bold text-on-surface">19°</p>
-<p class="text-xs text-slate-500">12°</p>
+<p class="font-medium text-slate-600 mb-2">冬（12〜2月）</p>
+<span class="material-symbols-outlined text-3xl text-on-secondary-container mb-2" data-icon="ac_unit">ac_unit</span>
+<p class="text-sm text-on-surface-variant">冷え込む日も多く、コートと防寒具を。</p>
 </div>
 </div>
+<p class="text-xs text-slate-500 mt-6">出発前に最新の天気予報をご確認ください。</p>
 </div>
 <!-- Currency Converter -->
 <div class="bg-secondary text-white rounded-2xl p-8 shadow-xl">
 <h2 class="font-headline-md text-headline-md mb-8 flex items-center gap-3">
 <span class="material-symbols-outlined text-4xl" data-icon="currency_exchange">currency_exchange</span>
-                        通貨換算
+                        両替と支払いのヒント
                     </h2>
-<div class="space-y-6">
+<div class="space-y-4 text-sm leading-relaxed">
 <div class="bg-white/10 rounded-xl p-4 border border-white/20">
-<div class="flex justify-between items-center mb-2">
-<span class="text-sm font-bold opacity-80">台湾ドル (TWD)</span>
-<span class="material-symbols-outlined" data-icon="flag">flag</span>
-</div>
-<div class="text-3xl font-black">1,000.00</div>
-</div>
-<div class="flex justify-center">
-<div class="bg-primary p-2 rounded-full shadow-lg">
-<span class="material-symbols-outlined text-2xl rotate-90" data-icon="sync_alt">sync_alt</span>
-</div>
+<p class="font-bold mb-1">ICカードが便利</p>
+<p class="opacity-80">電車・バスはICOCAやSuica等のICカードでスムーズに乗車できます。</p>
 </div>
 <div class="bg-white/10 rounded-xl p-4 border border-white/20">
-<div class="flex justify-between items-center mb-2">
-<span class="text-sm font-bold opacity-80">日本円 (JPY)</span>
-<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<p class="font-bold mb-1">現金も少し用意を</p>
+<p class="opacity-80">屋台や小さなお店では現金のみの場合があります。千円札と小銭があると安心です。</p>
 </div>
-<div class="text-3xl font-black">4,720.00</div>
+<div class="bg-white/10 rounded-xl p-4 border border-white/20">
+<p class="font-bold mb-1">両替は空港・銀行で</p>
+<p class="opacity-80">為替レートは日々変動します。旅行前に最新のレートをご確認ください。</p>
 </div>
-<p class="text-xs opacity-60 text-center">リアルタイムレート: 1 TWD = 4.72 JPY</p>
 </div>
 </div>
 </div>
@@ -316,7 +276,6 @@ JAL・ANA・スカイマーク等の国内線が発着
 <th class="px-6 py-4 text-left font-bold text-on-surface-variant uppercase tracking-wider text-xs">到着空港</th>
 <th class="px-6 py-4 text-left font-bold text-on-surface-variant uppercase tracking-wider text-xs">所要時間</th>
 <th class="px-6 py-4 text-left font-bold text-on-surface-variant uppercase tracking-wider text-xs">主要航空会社</th>
-<th class="px-6 py-4 text-left font-bold text-on-surface-variant uppercase tracking-wider text-xs">目安運賃 (TWD)</th>
 </tr>
 </thead>
 <tbody class="divide-y divide-gray-100">
@@ -325,49 +284,37 @@ JAL・ANA・スカイマーク等の国内線が発着
 <td class="px-6 py-4 text-on-surface-variant">関西国際 (KIX)</td>
 <td class="px-6 py-4 font-semibold text-secondary">約2.5時間</td>
 <td class="px-6 py-4 text-on-surface-variant">JAL、ANA、エバー航空、タイガーエア</td>
-<td class="px-6 py-4 font-bold text-primary">NT$4,000〜</td>
 </tr>
 <tr class="hover:bg-surface-container-low transition-colors">
 <td class="px-6 py-4 font-semibold text-on-surface flex items-center gap-2"><span class="text-lg">🇰🇷</span> ソウル (ICN)</td>
 <td class="px-6 py-4 text-on-surface-variant">関西国際 (KIX)</td>
 <td class="px-6 py-4 font-semibold text-secondary">約1.5時間</td>
 <td class="px-6 py-4 text-on-surface-variant">大韓航空、アシアナ、ジェジュ航空</td>
-<td class="px-6 py-4 font-bold text-primary">NT$3,500〜</td>
 </tr>
 <tr class="hover:bg-surface-container-low transition-colors">
 <td class="px-6 py-4 font-semibold text-on-surface flex items-center gap-2"><span class="text-lg">🇭🇰</span> 香港 (HKG)</td>
 <td class="px-6 py-4 text-on-surface-variant">関西国際 (KIX)</td>
 <td class="px-6 py-4 font-semibold text-secondary">約3.5時間</td>
 <td class="px-6 py-4 text-on-surface-variant">香港エクスプレス、キャセイパシフィック</td>
-<td class="px-6 py-4 font-bold text-primary">NT$5,000〜</td>
 </tr>
 <tr class="hover:bg-surface-container-low transition-colors">
 <td class="px-6 py-4 font-semibold text-on-surface flex items-center gap-2"><span class="text-lg">🇸🇬</span> シンガポール (SIN)</td>
 <td class="px-6 py-4 text-on-surface-variant">関西国際 (KIX)</td>
 <td class="px-6 py-4 font-semibold text-secondary">約7時間</td>
 <td class="px-6 py-4 text-on-surface-variant">シンガポール航空、スクート</td>
-<td class="px-6 py-4 font-bold text-primary">NT$7,500〜</td>
 </tr>
 <tr class="hover:bg-surface-container-low transition-colors">
 <td class="px-6 py-4 font-semibold text-on-surface flex items-center gap-2"><span class="text-lg">🇹🇭</span> バンコク (BKK)</td>
 <td class="px-6 py-4 text-on-surface-variant">関西国際 (KIX)</td>
 <td class="px-6 py-4 font-semibold text-secondary">約6時間</td>
 <td class="px-6 py-4 text-on-surface-variant">タイ航空、エアアジア</td>
-<td class="px-6 py-4 font-bold text-primary">NT$6,500〜</td>
 </tr>
 </tbody>
 </table>
 </div>
 <div class="px-8 py-4 bg-surface-container-low border-t border-gray-100">
-<p class="text-xs text-on-surface-variant">※ 運賃は目安です。時期・予約タイミングにより変動します。各航空会社の公式サイトでご確認ください。</p>
+<p class="text-xs text-on-surface-variant">※ 運航路線・所要時間は時期により変わります。最新情報は各航空会社の公式サイトでご確認ください。</p>
 </div>
-</div>
-<!-- Search Flight CTA -->
-<div class="mt-10 text-center">
-<a href="#" class="inline-flex items-center gap-3 px-10 py-4 bg-primary text-white font-bold rounded-full hover:bg-primary-container transition-all shadow-lg shadow-primary/20 active:scale-95 text-lg">
-<span class="material-symbols-outlined" data-icon="flight_takeoff">flight_takeoff</span>
-                    格安航空券を検索する
-                </a>
 </div>
 </div>
 </section>
@@ -415,16 +362,14 @@ JAL・ANA・スカイマーク等の国内線が発着
 </ul>
 </div>
 <div>
-<h4 class="font-bold text-blue-900 mb-4">Contact Info</h4>
+<h4 class="font-bold text-blue-900 mb-4">観光案内</h4>
 <p class="text-slate-500 text-xs">
-                    大阪市中央区道頓堀<br/>
-                    TEL: 06-1234-5678<br/>
-                    Email: info@osaka-discover.jp
+                    最新の営業時間・運休情報は、各施設・交通機関の公式サイトでご確認ください。
                 </p>
 </div>
 </div>
 <div class="max-w-7xl mx-auto px-8 mt-12 pt-8 border-t border-gray-200 text-center text-slate-400">
-            © 大阪観光局 2024. 無断複写・転載を禁じます。
+            © 大阪観光局 2026. 無断複写・転載を禁じます。
         </div>
 </footer>
 </body></html>
